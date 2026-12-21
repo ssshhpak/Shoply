@@ -6,31 +6,82 @@ import 'package:price_compare/shared/widgets/product_card.dart';
 
 class CatalogScreen extends ConsumerStatefulWidget {
   const CatalogScreen({super.key});
+
   @override
   ConsumerState<CatalogScreen> createState() => _CatalogScreenState();
 }
 
 class _CatalogScreenState extends ConsumerState<CatalogScreen> {
   String category = 'Все';
+
   @override
   Widget build(BuildContext context) {
     final products = ref.watch(productsProvider);
     final currency = ref.watch(currencyProvider);
-    return AppShell(index: 1, child: SafeArea(child: products.when(
-      loading: () => const Center(child: CircularProgressIndicator()),
-      error: (e, _) => Center(child: Text('Ошибка каталога: $e')),
-      data: (all) {
-        final categories = ['Все', ...all.map((p) => p.category).toSet()];
-        final filtered = category == 'Все' ? all : all.where((p) => p.category == category).toList();
-        return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Padding(padding: const EdgeInsets.fromLTRB(16,16,16,8), child: Text('Каталог', style: Theme.of(context).textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w800))),
-          Padding(padding: const EdgeInsets.symmetric(horizontal: 16), child: Text('Открытый каталог товаров. Цены — сохранённый рыночный снимок и могут отличаться в конкретном магазине.', style: Theme.of(context).textTheme.bodySmall)),
-          const SizedBox(height: 12),
-          SingleChildScrollView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.symmetric(horizontal: 16), child: Row(children: [for (final c in categories) Padding(padding: const EdgeInsets.only(right:8), child: ChoiceChip(label: Text(c), selected: category == c, onSelected: (_) => setState(() => category = c)))])),
-          const SizedBox(height: 8),
-          Expanded(child: ListView(padding: const EdgeInsets.symmetric(horizontal: 12), children: [for (final p in filtered) ProductCard(product: p, currency: currency)])),
-        ]);
-      },
-    )));
+    final colors = Theme.of(context).colorScheme;
+
+    return AppShell(
+      index: 1,
+      child: SafeArea(
+        child: products.when(
+          loading: () => const Center(child: CircularProgressIndicator()),
+          error: (error, _) => Center(child: Text('Ошибка каталога: $error')),
+          data: (all) {
+            final categories = ['Все', ...all.map((product) => product.category).toSet()];
+            final filtered = category == 'Все' ? all : all.where((product) => product.category == category).toList();
+            return Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 17, 18, 0),
+                  child: Row(
+                    children: [
+                      Expanded(child: Text('Каталог', style: Theme.of(context).textTheme.headlineMedium)),
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8),
+                        decoration: BoxDecoration(color: colors.surface, borderRadius: BorderRadius.circular(14)),
+                        child: Text(all.length.toString() + ' товаров', style: TextStyle(color: colors.onSurfaceVariant, fontSize: 11, fontWeight: FontWeight.w700)),
+                      ),
+                    ],
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 6, 18, 14),
+                  child: Text('Выбирай товар и сравнивай предложения магазинов.', style: TextStyle(color: colors.onSurfaceVariant)),
+                ),
+                SizedBox(
+                  height: 42,
+                  child: ListView.separated(
+                    scrollDirection: Axis.horizontal,
+                    padding: const EdgeInsets.symmetric(horizontal: 18),
+                    itemCount: categories.length,
+                    separatorBuilder: (_, __) => const SizedBox(width: 7),
+                    itemBuilder: (context, index) {
+                      final value = categories.elementAt(index);
+                      return ChoiceChip(
+                        label: Text(value),
+                        selected: category == value,
+                        onSelected: (_) => setState(() => category = value),
+                      );
+                    },
+                  ),
+                ),
+                const SizedBox(height: 10),
+                Expanded(
+                  child: filtered.isEmpty
+                      ? const Center(child: Text('В этой категории пока нет товаров'))
+                      : ListView.separated(
+                          padding: const EdgeInsets.fromLTRB(14, 2, 14, 20),
+                          itemCount: filtered.length,
+                          separatorBuilder: (_, __) => const SizedBox(height: 9),
+                          itemBuilder: (context, index) => ProductCard(product: filtered[index], currency: currency),
+                        ),
+                ),
+              ],
+            );
+          },
+        ),
+      ),
+    );
   }
 }

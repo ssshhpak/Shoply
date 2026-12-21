@@ -23,7 +23,7 @@ class SettingsScreen extends ConsumerWidget {
       const Divider(height: 32),
       ListTile(leading: const Icon(Icons.account_circle_outlined), title: const Text('Аккаунт'), subtitle: const Text('Локальный профиль'), trailing: const Icon(Icons.chevron_right), onTap: () => context.push('/account')),
       ListTile(leading: const Icon(Icons.history), title: const Text('Очистить историю поиска'), onTap: () async { await ref.read(searchHistoryProvider.notifier).clear(); if(context.mounted) ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('История очищена'))); }),
-      const ListTile(leading: Icon(Icons.info_outline), title: Text('О приложении'), subtitle: Text('PriceCompare • учебный офлайн-проект')),
+      const ListTile(leading: Icon(Icons.info_outline), title: Text('О приложении'), subtitle: Text('Shoply • покупки с выгодой')),
     ])));
   }
 }

@@ -4,7 +4,7 @@
     "name": "Молоко Петропавловское 3.2% 900 мл",
     "description": "Молоко Петропавловское 3.2% 900 мл — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p1.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -265,7 +265,7 @@
     "name": "Хлеб белый",
     "description": "Хлеб белый — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p2.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -652,7 +652,7 @@
     "name": "Яйца десяток",
     "description": "Яйца десяток — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p3.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -1165,7 +1165,7 @@
     "name": "Сыр Gauda",
     "description": "Сыр Gauda — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1452195100486-9cc805987862?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p4.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -1804,7 +1804,7 @@
     "name": "Кофе Jacobs 95 г",
     "description": "Кофе Jacobs 95 г — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p5.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -2065,7 +2065,7 @@
     "name": "Макароны Barilla",
     "description": "Макароны Barilla — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p6.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -2452,7 +2452,7 @@
     "name": "Подсолнечное масло",
     "description": "Подсолнечное масло — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p7.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -2965,7 +2965,7 @@
     "name": "Рис 900 г",
     "description": "Рис 900 г — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p8.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -3604,7 +3604,7 @@
     "name": "Куриное филе",
     "description": "Куриное филе — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p9.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -3865,7 +3865,7 @@
     "name": "Йогурт натуральный",
     "description": "Йогурт натуральный — популярная модель или позиция для ежедневных покупок.",
     "category": "Продукты",
-    "imageUrl": "https://images.unsplash.com/photo-1571212515416-fca77acf5d??w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p1.jpg",
     "offers": [
       {
         "storeId": "arbuz",
@@ -4252,7 +4252,7 @@
     "name": "iPhone 15 128 ГБ",
     "description": "iPhone 15 128 ГБ — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p12.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -4765,7 +4765,7 @@
     "name": "Samsung Galaxy S24",
     "description": "Samsung Galaxy S24 — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p12.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -5278,7 +5278,7 @@
     "name": "Ноутбук Acer Aspire",
     "description": "Ноутбук Acer Aspire — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p13.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -5539,7 +5539,7 @@
     "name": "Наушники Sony WH",
     "description": "Наушники Sony WH — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p14.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -5926,7 +5926,7 @@
     "name": "Планшет Samsung Tab",
     "description": "Планшет Samsung Tab — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p15.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -6439,7 +6439,7 @@
     "name": "Смарт-часы Amazfit",
     "description": "Смарт-часы Amazfit — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p16.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -6952,7 +6952,7 @@
     "name": "Игровая мышь Logitech",
     "description": "Игровая мышь Logitech — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p17.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -7213,7 +7213,7 @@
     "name": "Power Bank 20000",
     "description": "Power Bank 20000 — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p18.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -7600,7 +7600,7 @@
     "name": "Кроссовки Nike Air",
     "description": "Кроссовки Nike Air — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p19.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -7861,7 +7861,7 @@
     "name": "Кроссовки Adidas",
     "description": "Кроссовки Adidas — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p19.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -8122,7 +8122,7 @@
     "name": "Куртка мужская",
     "description": "Куртка мужская — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p21.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -8383,7 +8383,7 @@
     "name": "Джинсы Levi's",
     "description": "Джинсы Levi's — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p22.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -8644,7 +8644,7 @@
     "name": "Футболка хлопок",
     "description": "Футболка хлопок — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p23.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -8905,7 +8905,7 @@
     "name": "Зимняя шапка",
     "description": "Зимняя шапка — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p24.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -9166,7 +9166,7 @@
     "name": "Рюкзак спортивный",
     "description": "Рюкзак спортивный — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p25.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -9427,7 +9427,7 @@
     "name": "Спортивный костюм",
     "description": "Спортивный костюм — популярная модель или позиция для ежедневных покупок.",
     "category": "Одежда",
-    "imageUrl": "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p26.jpg",
     "offers": [
       {
         "storeId": "ozon",
@@ -9688,7 +9688,7 @@
     "name": "Кофемашина DeLonghi",
     "description": "Кофемашина DeLonghi — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p27.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -10201,7 +10201,7 @@
     "name": "Пылесос Samsung",
     "description": "Пылесос Samsung — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p28.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -10714,7 +10714,7 @@
     "name": "Утюг Philips",
     "description": "Утюг Philips — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1521207418485-99c705420785?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p29.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -10975,7 +10975,7 @@
     "name": "Чайник Tefal",
     "description": "Чайник Tefal — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1594213114663-d94db9b1ca10?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p27.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -11362,7 +11362,7 @@
     "name": "Мультиварка Polaris",
     "description": "Мультиварка Polaris — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p31.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -11875,7 +11875,7 @@
     "name": "Блендер Moulinex",
     "description": "Блендер Moulinex — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p32.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -12388,7 +12388,7 @@
     "name": "Микроволновка LG",
     "description": "Микроволновка LG — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1585659722983-3a675dabf23d?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p33.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -12649,7 +12649,7 @@
     "name": "Холодильник Haier",
     "description": "Холодильник Haier — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p34.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -13036,7 +13036,7 @@
     "name": "Стиральная машина LG",
     "description": "Стиральная машина LG — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p35.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -13549,7 +13549,7 @@
     "name": "Кондиционер Samsung",
     "description": "Кондиционер Samsung — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1631545806609-7d17b0ab4fd3?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p34.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -14062,7 +14062,7 @@
     "name": "Принтер HP",
     "description": "Принтер HP — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p37.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -14323,7 +14323,7 @@
     "name": "SSD накопитель 1 ТБ",
     "description": "SSD накопитель 1 ТБ — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p38.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -14710,7 +14710,7 @@
     "name": "Телевизор LG 55\"",
     "description": "Телевизор LG 55\" — популярная модель или позиция для ежедневных покупок.",
     "category": "Электроника",
-    "imageUrl": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p39.jpg",
     "offers": [
       {
         "storeId": "technodom",
@@ -15223,7 +15223,7 @@
     "name": "Конвектор электрический",
     "description": "Конвектор электрический — популярная модель или позиция для ежедневных покупок.",
     "category": "Бытовая техника",
-    "imageUrl": "https://images.unsplash.com/photo-1632826883873-b0d8193c9b06?w=800&auto=format&fit=crop",
+    "imageUrl": "assets/images/products/p29.jpg",
     "offers": [
       {
         "storeId": "technodom",
