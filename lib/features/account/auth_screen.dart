@@ -160,7 +160,7 @@ class _AuthScreenState extends State<AuthScreen> {
                         width: 42,
                         height: 42,
                         decoration: BoxDecoration(color: colors.primary, borderRadius: BorderRadius.circular(14)),
-                        child: Icon(Icons.shopping_bag_rounded, color: colors.onPrimary),
+                        child: ClipRRect(borderRadius: BorderRadius.circular(14), child: Image.asset('assets/images/shoply_logo.png', width: 42, height: 42, fit: BoxFit.cover)),
                       ),
                       const SizedBox(width: 10),
                       const Text('Shoply', style: TextStyle(fontSize: 21, fontWeight: FontWeight.w800)),

@@ -26,6 +26,11 @@ class FavoritesNotifier extends StateNotifier<Set<String>> {
       state = {...state, id};
     }
   }
+
+  Future<void> clear() async {
+    await Hive.box<String>(LocalStore.favorites).clear();
+    state = <String>{};
+  }
 }
 
 final shoppingProvider = StateNotifierProvider<ShoppingNotifier, Map<String, int>>((ref) => ShoppingNotifier());
@@ -44,6 +49,11 @@ class ShoppingNotifier extends StateNotifier<Map<String, int>> {
   }
   void toggle(String id) => setQuantity(id, state.containsKey(id) ? 0 : 1);
   void remove(String id) => setQuantity(id, 0);
+
+  Future<void> clear() async {
+    await Hive.box<String>(LocalStore.shopping).clear();
+    state = <String, int>{};
+  }
 }
 
 final searchHistoryProvider = StateNotifierProvider<SearchHistoryNotifier, List<String>>((ref) => SearchHistoryNotifier());

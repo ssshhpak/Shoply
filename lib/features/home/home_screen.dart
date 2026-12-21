@@ -44,11 +44,9 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
             children: [
               Row(
                 children: [
-                  Container(
-                    width: 46,
-                    height: 46,
-                    decoration: BoxDecoration(color: colors.primary, borderRadius: BorderRadius.circular(16)),
-                    child: Icon(Icons.shopping_bag_rounded, color: colors.onPrimary, size: 24),
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(15),
+                    child: Image.asset('assets/images/shoply_logo.png', width: 46, height: 46, fit: BoxFit.cover),
                   ),
                   const SizedBox(width: 11),
                   Expanded(

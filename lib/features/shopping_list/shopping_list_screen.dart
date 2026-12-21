@@ -88,6 +88,16 @@ class ShoppingListScreen extends ConsumerWidget {
                         decoration: BoxDecoration(color: colors.surface, borderRadius: BorderRadius.circular(14)),
                         child: Text(itemCount.toString() + ' шт.', style: TextStyle(color: colors.primary, fontWeight: FontWeight.w800, fontSize: 12)),
                       ),
+                      IconButton.filledTonal(
+                        tooltip: 'Очистить список покупок',
+                        onPressed: () async {
+                          await ref.read(shoppingProvider.notifier).clear();
+                          if (context.mounted) {
+                            ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Список покупок очищен')));
+                          }
+                        },
+                        icon: const Icon(Icons.delete_sweep_outlined),
+                      ),
                     ],
                   ),
                   const SizedBox(height: 5),
