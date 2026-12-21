@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:price_compare/core/providers/app_providers.dart';
-import 'package:price_compare/core/router/app_router.dart';
-import 'package:price_compare/shared/widgets/product_card.dart';
+import 'package:shoply/core/providers/app_providers.dart';
+import 'package:shoply/core/router/app_router.dart';
+import 'package:shoply/shared/widgets/product_card.dart';
 
 class CatalogScreen extends ConsumerStatefulWidget {
   const CatalogScreen({super.key});

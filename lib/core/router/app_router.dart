@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:price_compare/features/home/home_screen.dart';
-import 'package:price_compare/features/search/search_screen.dart';
-import 'package:price_compare/features/product_details/product_details_screen.dart';
-import 'package:price_compare/features/favorites/favorites_screen.dart';
-import 'package:price_compare/features/shopping_list/shopping_list_screen.dart';
-import 'package:price_compare/features/settings/settings_screen.dart';
-import 'package:price_compare/features/catalog/catalog_screen.dart';
-import 'package:price_compare/features/account/account_screen.dart';
-import 'package:price_compare/features/account/auth_screen.dart';
+import 'package:shoply/features/home/home_screen.dart';
+import 'package:shoply/features/search/search_screen.dart';
+import 'package:shoply/features/product_details/product_details_screen.dart';
+import 'package:shoply/features/favorites/favorites_screen.dart';
+import 'package:shoply/features/shopping_list/shopping_list_screen.dart';
+import 'package:shoply/features/settings/settings_screen.dart';
+import 'package:shoply/features/catalog/catalog_screen.dart';
+import 'package:shoply/features/account/account_screen.dart';
+import 'package:shoply/features/account/auth_screen.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 final appRouter = GoRouter(

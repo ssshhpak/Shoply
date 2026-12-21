@@ -2,9 +2,9 @@ import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
-import 'package:price_compare/core/providers/app_providers.dart';
-import 'package:price_compare/data/models/product.dart';
-import 'package:price_compare/shared/widgets/product_card.dart';
+import 'package:shoply/core/providers/app_providers.dart';
+import 'package:shoply/data/models/product.dart';
+import 'package:shoply/shared/widgets/product_card.dart';
 
 class ProductDetailsScreen extends ConsumerWidget {
   final String productId;

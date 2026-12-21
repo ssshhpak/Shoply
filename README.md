@@ -69,7 +69,7 @@ Shoply — Flutter-приложение для покупок и сравнен�
 - `android/` — настройки Android; `app/src/main/kotlin/com/example/shoply/` — точка входа Android. `app/build.gradle.kts` задаёт namespace и application ID `com.example.shoply`.
 - `ios/` — проект iOS; `Runner/Info.plist` задаёт имя Shoply, а `Runner.xcodeproj/project.pbxproj` — идентификаторы сборки.
 - `web/` — веб-манифест и HTML-заголовок Shoply.
-- `pubspec.yaml` — Flutter-зависимости, SDK и включённые ресурсы. Внутреннее имя Dart-пакета пока `price_compare`, поэтому импорты в коде используют `package:price_compare/...`.
+- `pubspec.yaml` — Flutter-зависимости, SDK и включённые ресурсы. Dart-пакет называется `shoply`, импорты используют `package:shoply/...`.
 
 ## Запуск приложения
 

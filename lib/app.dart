@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:price_compare/core/providers/app_providers.dart';
-import 'package:price_compare/core/router/app_router.dart';
-import 'package:price_compare/core/theme/app_theme.dart';
+import 'package:shoply/core/providers/app_providers.dart';
+import 'package:shoply/core/router/app_router.dart';
+import 'package:shoply/core/theme/app_theme.dart';
 
-class PriceCompareApp extends ConsumerWidget {
-  const PriceCompareApp({super.key});
+class ShoplyApp extends ConsumerWidget {
+  const ShoplyApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

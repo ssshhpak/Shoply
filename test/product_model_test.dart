@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:price_compare/data/models/product.dart';
-import 'package:price_compare/data/models/price_offer.dart';
-import 'package:price_compare/data/models/price_point.dart';
+import 'package:shoply/data/models/product.dart';
+import 'package:shoply/data/models/price_offer.dart';
+import 'package:shoply/data/models/price_point.dart';
 
 void main() {
   test('best price is calculated correctly', () {

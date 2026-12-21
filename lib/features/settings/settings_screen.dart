@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:price_compare/core/providers/app_providers.dart';
-import 'package:price_compare/core/router/app_router.dart';
+import 'package:shoply/core/providers/app_providers.dart';
+import 'package:shoply/core/router/app_router.dart';
 import 'package:go_router/go_router.dart';
 
 class SettingsScreen extends ConsumerWidget {

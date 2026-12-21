@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/services.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:price_compare/data/datasources/local_store.dart';
-import 'package:price_compare/data/models/product.dart';
-import 'package:price_compare/data/models/store.dart';
-import 'package:price_compare/data/repositories/product_repository.dart';
-import 'package:price_compare/data/repositories/product_repository_impl.dart';
+import 'package:shoply/data/datasources/local_store.dart';
+import 'package:shoply/data/models/product.dart';
+import 'package:shoply/data/models/store.dart';
+import 'package:shoply/data/repositories/product_repository.dart';
+import 'package:shoply/data/repositories/product_repository_impl.dart';
 
 final repositoryProvider = Provider<ProductRepository>((ref) => ProductRepositoryImpl(bundle: rootBundle));
 

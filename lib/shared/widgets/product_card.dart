@@ -2,7 +2,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
-import 'package:price_compare/data/models/product.dart';
+import 'package:shoply/data/models/product.dart';
 
 class ProductImage extends StatelessWidget {
   final String imageUrl;

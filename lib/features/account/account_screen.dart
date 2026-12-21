@@ -4,7 +4,7 @@ import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:price_compare/data/datasources/account_database.dart';
+import 'package:shoply/data/datasources/account_database.dart';
 
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});
