@@ -1,0 +1,97 @@
+[
+  {
+    "id": "arbuz",
+    "name": "Arbuz",
+    "logo": "",
+    "accent": "#43A047",
+    "categories": [
+      "Продукты"
+    ],
+    "sourceUrl": "https://arbuz.kz/",
+    "snapshotDate": "2026-12-20"
+  },
+  {
+    "id": "magnum",
+    "name": "Magnum",
+    "logo": "",
+    "accent": "#E53935",
+    "categories": [
+      "Продукты"
+    ],
+    "sourceUrl": "https://magnum.kz/",
+    "snapshotDate": "2026-12-20"
+  },
+  {
+    "id": "small",
+    "name": "Small",
+    "logo": "",
+    "accent": "#2F80ED",
+    "categories": [
+      "Продукты"
+    ],
+    "sourceUrl": "https://small.kz/",
+    "snapshotDate": "2026-12-20"
+  },
+  {
+    "id": "galmart",
+    "name": "Galmart",
+    "logo": "",
+    "accent": "#43A047",
+    "categories": [
+      "Продукты"
+    ],
+    "sourceUrl": "https://galmart.kz/",
+    "snapshotDate": "2026-12-20"
+  },
+  {
+    "id": "technodom",
+    "name": "Technodom",
+    "logo": "",
+    "accent": "#5C6BC0",
+    "categories": [
+      "Электроника",
+      "Бытовая техника"
+    ],
+    "sourceUrl": "https://www.technodom.kz/",
+    "snapshotDate": "2026-12-20"
+  },
+  {
+    "id": "mechta",
+    "name": "Mechta",
+    "logo": "",
+    "accent": "#00ACC1",
+    "categories": [
+      "Электроника",
+      "Бытовая техника"
+    ],
+    "sourceUrl": "https://www.mechta.kz/",
+    "snapshotDate": "2026-12-20"
+  },
+  {
+    "id": "ozon",
+    "name": "Ozon Казахстан",
+    "logo": "",
+    "accent": "#005BFF",
+    "categories": [
+      "Продукты",
+      "Электроника",
+      "Одежда",
+      "Бытовая техника"
+    ],
+    "sourceUrl": "https://www.ozon.kz/",
+    "snapshotDate": "2026-12-20"
+  },
+  {
+    "id": "wildberries",
+    "name": "Wildberries Казахстан",
+    "logo": "",
+    "accent": "#9C27B0",
+    "categories": [
+      "Электроника",
+      "Одежда",
+      "Бытовая техника"
+    ],
+    "sourceUrl": "https://www.wildberries.ru/",
+    "snapshotDate": "2026-12-20"
+  }
+]
